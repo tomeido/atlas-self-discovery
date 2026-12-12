@@ -1,1 +1,8 @@
-{"name":"atlas-self-discovery","private":true,"type":"module","scripts":{"check":"node validate.mjs"}}
+{
+  "name": "atlas-self-discovery",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node validate.mjs && node --test storage.test.mjs navigation.test.mjs"
+  }
+}
